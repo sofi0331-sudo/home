@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("22.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Arial', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+header {
+    position: fixed;
+    top: 0; width: 100%;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 60px; z-index: 100;
+}
+.logo { height: 45px; }
+nav ul { display: flex; list-style: none; gap: 40px; }
+nav ul li a { text-decoration: none; color: white; font-weight: bold; text-transform: uppercase; font-size: 13px; }
+.search-box input { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.5); border-radius: 20px; padding: 6px 15px; color: white; outline: none; }
+.socials { display: flex; gap: 15px; }
+.socials img { width: 20px; filter: brightness(0) invert(1); }
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 0 50px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    width: 100%;
+}
+
+.content h1 { font-size: 80px; line-height: 0.85; font-weight: 900; margin-bottom: 15px; }
+.content p { max-width: 400px; font-size: 15px; color: #ccc; margin-bottom: 30px; }
+.btn-more {
+    padding: 12px 35px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    border-radius: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.4s ease; 
+}
+
+.btn-more:hover {
+    background: white;   
+    color: #4b0082;      
+    transform: translateY(-3px); 
+}
+
+.image-block img { width: 550px; filter: drop-shadow(0 0 30px rgba(0, 229, 255, 0.2)); }
+
+.vertical-container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+}
+
+.centered h1 { font-size: 60px; }
+
+.image-block-large img {
+    width: 1300px; 
+    border-radius: 20px;
+}
+
+
+.image-block-small img {
+    width: 1200px; 
+    border-radius: 15px;
+    filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.1));
+}
